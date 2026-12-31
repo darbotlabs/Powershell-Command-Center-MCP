@@ -1,6 +1,12 @@
 **Objective:**  
 Package the PowerShell Command Center (PSCC) as a local MCP (Multi-Command Platform) connector, so that tools like Claude and VSCode can install the connector and invoke all PSCC capabilities via MCP commands, including custom script execution, thread management, and output handling.
 
+## Documentation
+
+This repository currently contains a specification and legacy PSCC reference, not an implemented MCP connector. For the repository status, verified setup steps, architecture, configuration notes, workflows, troubleshooting, and source evidence, see the [documentation landing page](docs/index.md).
+
+**Implementation status:** No connector source, package manifest, configuration template, test suite, or build/lint configuration is present in the checked repository at revision `d6f58b750ddebf327aaa6fafaa57d853772123be`.
+
 ---
 
 ### 1. **Connector Overview & Goals**
@@ -87,8 +93,8 @@ Package the PowerShell Command Center (PSCC) as a local MCP (Multi-Command Platf
 - All technical details, prerequisites, and workflows should be implemented as described at the bottom of this readme. 
 ---
 
-**Validation Audit**
-- Completed tool needs full end to end validation and produciton polish. 
+**Validation status**
+- End-to-end connector validation and production polish remain pending; no implemented connector is available to validate.
 
 
 ---
